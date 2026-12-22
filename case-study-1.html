@@ -76,7 +76,10 @@
     .toc-list li { margin-bottom:0.1rem; }
     .toc-list a { display:block; padding:6px 10px; font-size:0.78rem; color:var(--ink-muted); text-decoration:none; border-left:2px solid var(--border); transition:all var(--transition); line-height:1.4; }
     .toc-list a:hover, .toc-list a.active { color:var(--accent); border-left-color:var(--accent); background:var(--accent-dim); }
-    .toc-sub { padding-left:0.8rem !important; font-size:0.72rem !important; }
+    .toc-list a:not(.toc-sub) { font-weight:500; color:var(--ink); }
+    .toc-list li:not(:first-child) > a:not(.toc-sub) { margin-top:0.55rem; }
+    .toc-sub { padding-left:1.4rem !important; font-size:0.72rem !important; color:var(--ink-muted); }
+    .toc-list a.active { color:var(--accent); }
 
     .cs-content { min-width:0; }
     .cs-section { margin-bottom:4.2rem; scroll-margin-top:90px; }
@@ -116,7 +119,7 @@
     .assumption-category .sub-section-title { margin-bottom: 0.6rem; }
 
     .sub-section { margin-bottom:3rem; scroll-margin-top:90px; }
-    .sub-label { display:inline-flex; align-items:center; gap:8px; font-family:var(--font-mono); font-size:0.63rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent); margin-bottom:0.6rem; }
+    .sub-label { display:inline-flex; align-items:center; gap:8px; font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent); margin-bottom:0.6rem; }
     .sub-label::before { content:''; display:block; width:16px; height:1px; background:var(--accent); }
 
     .chart-card { background:var(--bg-surface); border:1px solid var(--border); border-radius:var(--radius); padding:1.4rem; margin-bottom:1.8rem; }
@@ -494,7 +497,7 @@
 
           <!-- NEW: Quarterly DSCR profile -->
           <div class="chart-card">
-            <div class="chart-card-title">Minimum DSCR is met for all 4 quarters after 7 years of operation</div>
+            <div class="chart-card-title">Minimum DSCR is met for all 4 quarters after 6 years of operation</div>
             <div class="chart-wrapper" style="height:280px"><canvas id="chartQDSCR"></canvas></div>
             <div class="chart-caption">
               <p><strong>DSCR covenant is met in all quarters from year 6 of operations onwards:</strong></p>
@@ -519,7 +522,7 @@
         <div class="links-group">
           <div class="links-group-label">My Model &amp; Working Files</div>
           <ul class="links-list">
-            <li><a href="Norfolk_Vanguard_OWF_Model.xlsx" target="_blank"><span class="link-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span><span class="link-meta"><span class="link-name">Norfolk Vanguard West — Full Financial Model (.xlsx)</span><span class="link-desc">Excel workbook · Construction &amp; Operations modules · My model</span></span></a></li>
+            <li><a href="#" target="_blank"><span class="link-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></span><span class="link-meta"><span class="link-name">Norfolk Vanguard West — Full Financial Model (.xlsx)</span><span class="link-desc">Excel workbook · Construction &amp; Operations modules · My model</span></span></a></li>
           </ul>
         </div>
       </section>
