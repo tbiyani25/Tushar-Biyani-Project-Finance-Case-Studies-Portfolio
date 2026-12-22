@@ -246,12 +246,12 @@
     .case-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-      gap: 1px;
-      background: var(--border);
-      border: 1px solid var(--border);
+      gap: 1.2rem;
     }
     .card {
       background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
       padding: 2rem;
       position: relative;
       overflow: hidden;
@@ -419,6 +419,8 @@
       text-align: center; padding: 2.8rem 2rem;
       color: var(--ink-faint); font-size: 0.88rem;
       background: var(--bg-surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
     }
 
     /* ===== MOBILE ===== */
